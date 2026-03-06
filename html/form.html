@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Form</title>
+</head>
+<body>
+    <form action="index.php" method="post" >
+
+        <label for="username"> username: </label>
+        <input type="text" id=" username" placeholder="Manta" minlength="6" maxlength="12" required>
+<br>
+<label for="password"> password</label>
+        <input type="password" id="password"  minlength="5" maxlength="10"> <br>
+        <br>
+
+<label for="email"> email</label>
+        <input type="email" id="email"  minlength="5" maxlength="30" required> <br>
+        <br>
+
+
+        <label for="phone"> phone number</label>
+        <input type="phone number" id="phone number"  pattern="[0-9]11" placeholder="+2349134849322"> <br>
+        <br>
+
+         <label for="bday"> birthdate </label>
+         <input type="date" id="bday"><br>
+
+         <label for="quantity" > Quantity </label> 
+         <input type="number" id="quantity" name="quantity" min="-2" max="100" placeholder="20"><br>
+<br>
+        <label for="title" > <title> title: </label>
+
+        <label for="Mr" > Mr </label>
+            <input type="radio" id="Mr" value="Mr" name="title">
+
+        <label for="Mrs" > Mrs </label>
+            <input type="radio" id="Mrs" value="Mrs" name="title">
+
+        <label for="Eng" > Eng </label> 
+        <input type="radio" id="Eng" value="Eng" name="title">
+<br>
+
+<input type="reset">
+<br><br>
+        <input type="submit">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </form>
+</body>
+</html>
